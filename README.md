@@ -7,7 +7,7 @@
 The software helps users manage storage more efficiently, solve low disk space problems, upgrade to larger drives and maintain their Windows systems. With its intuitive interface and advanced disk management capabilities, it is suitable for both everyday users and IT professionals.
 
 ---
-[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](#)
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest)
 
 ### Key Features
 
